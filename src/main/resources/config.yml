@@ -1,0 +1,5 @@
+# MomentumSpeed configuration
+
+gui:
+  # Show the momentum meter in the action bar while it's building or decaying.
+  enabled: true
