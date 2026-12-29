@@ -1,0 +1,39 @@
+name: GhostSpearMomentum
+version: 1.0.0
+main: com.southpoint.ghostspear.GhostSpearPlugin
+api-version: '1.21'
+author: Controversy
+description: Combined GhostSpear and MomentumSpeed plugin.
+
+commands:
+  makespear:
+    description: Turns the item in your hand into a Ghost Spear.
+    usage: /makespear
+  cancelghost:
+    description: Force-cancels your own active ghost state, restoring you and removing your vessel.
+    usage: /cancelghost
+  momentumspeed:
+    description: Manage the MomentumSpeed module
+    usage: /momentumspeed reload | grant <player> | revoke <player>
+    permission: momentumspeed.admin
+  momentumstop:
+    description: Instantly drop your own momentum to zero
+    usage: /momentumstop
+    permission: momentumspeed.stop
+
+permissions:
+  ghostspear.craft:
+    description: Allows using /makespear to create a Ghost Spear
+    default: op
+  ghostspear.use:
+    description: Allows using a Ghost Spear's ghost/lunge ability once you have one
+    default: true
+  momentumspeed.use:
+    description: Builds momentum speed while sprinting. Off by default, use /momentumspeed grant instead.
+    default: false
+  momentumspeed.admin:
+    description: Reload the config and grant/revoke the momentum ability
+    default: op
+  momentumspeed.stop:
+    description: Instantly zero your own momentum
+    default: true
